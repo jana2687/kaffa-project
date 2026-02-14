@@ -1,0 +1,36 @@
+:root {
+    --main-color: rgb(77, 139, 85);
+    --light-color: rgb(244, 244, 242);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Sansita Swashed", system-ui;
+}
+
+body {
+    font-family: "Oswald", sans-serif;
+}
+
+#about,
+#menu {
+    background-image: url("../images/leaves_pattern.png");
+    background-color: var(--main-color);
+}
+
+/*                my classes           */
+.text-kaffa {
+    color: var(--main-color) !important;
+}
+
+.btn-kaffa {
+    border: 1px solid var(--main-color) !important;
+}
+
+.bg-kaffa {
+    background-color: var(--main-color) !important;
+}

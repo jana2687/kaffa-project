@@ -1,0 +1,195 @@
+@media (max-width: 1300px) {
+    header nav {
+        margin-block: 12px;
+    }
+
+    header nav .navbar-toggler:focus {
+        box-shadow: none;
+        background-color: var(--light-color);
+    }
+
+    header nav .navbar-collapse {
+        text-align: center;
+    }
+
+    header nav .navbar-collapse .navbar-nav {
+        background-color: var(--main-color);
+        border-radius: 10px;
+    }
+
+    header nav .nav-link {
+        position: relative;
+        overflow: hidden;
+        z-index: 2;
+        display: block
+    }
+
+    header nav .nav-link:hover {
+        color: var(--main-color);
+    }
+
+    header nav .nav-link:before,
+    header nav .nav-link span,
+    header nav .nav-link:after {
+        display: block;
+        background-color: var(--light-color);
+        z-index: -1;
+    }
+
+
+    header nav .container .navbar-brand {
+        width: 20%;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption {
+        font-size: clamp(17px, 2vw, 34px);
+        width: 100%;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption h2 {
+        font-size: 33px;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption p {
+        margin-block: 20px;
+        letter-spacing: 1.3px;
+
+    }
+
+    header #carouselExampleCaptions .carousel-indicators button {
+        width: 8px;
+        height: 8px;
+    }
+
+    #menu .nav-tabs {
+        width: max-content;
+    }
+
+    #menu .tab-pane .item {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #BeansCoffee {
+        min-height: 0px;
+    }
+
+    #BeansCoffee .content>* {
+        font-size: 25px;
+    }
+
+    #BeansCoffee .content i {
+        font-size: 40px;
+    }
+
+    #book .container {
+        background-image: none;
+    }
+
+    #book form {
+        width: 90%;
+        margin: auto;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    header nav .navbar-collapse ul {
+        width: 75%;
+        margin: auto;
+    }
+
+    header nav .container .navbar-brand {
+        width: 17%;
+    }
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    header .carousel-inner .carousel-item .carousel-caption h2 {
+        font-size: 43px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    header nav .container .navbar-brand {
+        width: 13%;
+    }
+
+    header nav .navbar-collapse ul {
+        width: 550px;
+        margin: auto;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption h2 {
+        font-size: 50px;
+    }
+
+    #about .part2 .box .specialcard {
+        width: fit-content;
+        overflow: hidden;
+    }
+
+    #menu .tab-pane .item {
+        max-width: 380px;
+        margin: auto;
+    }
+
+    #BeansCoffee {
+        min-height: 350px;
+    }
+
+    #BeansCoffee .content>* {
+        font-size: 50px;
+    }
+
+    #BeansCoffee h2 {
+        color: var(--main-color);
+        font-size: 80px;
+    }
+
+    #book .container {
+        background-image: url('../images/girl.png');
+        background-size: 50%;
+    }
+
+    #book form {
+        width: 50%;
+        margin: initial;
+        margin-left: auto;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    header nav .container .navbar-brand {
+        width: 10%;
+    }
+
+    header nav .navbar-collapse ul {
+        width: 63%;
+        margin: 0px;
+    }
+
+    header nav .navbar-collapse .navbar-nav {
+        background-color: transparent;
+        border-radius: 0px;
+    }
+
+    header nav .nav-link:hover {
+        color: var(--light-color);
+    }
+
+    header nav .nav-link:before,
+    header nav .nav-link span,
+    header nav .nav-link:after {
+        background-color: var(--main-color);
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption h2 {
+        font-size: 60px;
+    }
+
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}
